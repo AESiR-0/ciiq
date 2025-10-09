@@ -1,0 +1,78 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Certificate {
+  id          String   @id @default(cuid())
+  studentId   String   @unique
+  name        String
+  course      String
+  issuedAt    DateTime
+  status      CertificateStatus @default(PENDING)
+  certificateUrl String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("certificates")
+}
+
+model VerificationLog {
+  id          String   @id @default(cuid())
+  studentId   String
+  ipAddress   String
+  userAgent   String?
+  status      VerificationStatus
+  createdAt   DateTime @default(now())
+
+  @@map("verification_logs")
+}
+
+model NewsletterSubscription {
+  id          String   @id @default(cuid())
+  email       String   @unique
+  subscribed  Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("newsletter_subscriptions")
+}
+
+model ContactMessage {
+  id          String   @id @default(cuid())
+  name        String
+  email       String
+  subject     String
+  message     String
+  status      MessageStatus @default(PENDING)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("contact_messages")
+}
+
+enum CertificateStatus {
+  VERIFIED
+  PENDING
+  REVOKED
+}
+
+enum VerificationStatus {
+  SUCCESS
+  FAILED
+  RATE_LIMITED
+}
+
+enum MessageStatus {
+  PENDING
+  READ
+  REPLIED
+  ARCHIVED
+}
