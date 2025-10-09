@@ -72,7 +72,8 @@ export async function POST(request: NextRequest) {
     const sanitizedStudentId = sanitizeInput(studentId);
 
     // Log verification attempt for audit
-    console.log(`Verification attempt for ID: ${sanitizedStudentId} from IP: ${request.ip}`);
+    const ip = request.headers.get('x-forwarded-for') || request.headers.get('x-real-ip') || 'unknown';
+    console.log(`Verification attempt for ID: ${sanitizedStudentId} from IP: ${ip}`);
 
     // Find certificate in mock database
     const certificate = mockCertificates.find(cert => cert.id === sanitizedStudentId);

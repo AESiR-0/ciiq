@@ -3,7 +3,7 @@ import { Footer } from "@/components/layout/footer";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
-import { Shield, Target, Users, Award, Globe, Lock } from "lucide-react";
+import { Shield, Target, Users, Globe } from "lucide-react";
 
 const team = [
   {
@@ -163,7 +163,7 @@ export default function About() {
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {values.map((value, index) => (
+              {values.map((value) => (
                 <Card key={value.title} className="text-center hover:border-primary/30 transition-all duration-300">
                   <CardHeader>
                     <div className="flex justify-center mb-4">
@@ -199,7 +199,7 @@ export default function About() {
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {team.map((member, index) => (
+              {team.map((member) => (
                 <Card key={member.name} className="text-center hover:border-primary/30 transition-all duration-300">
                   <CardHeader>
                     <div className="w-24 h-24 bg-surface rounded-full mx-auto mb-4 flex items-center justify-center">
@@ -236,7 +236,7 @@ export default function About() {
             </div>
             <div className="max-w-4xl mx-auto">
               <div className="space-y-8">
-                {timeline.map((item, index) => (
+                {timeline.map((item) => (
                   <div key={item.year} className="flex items-start space-x-6">
                     <div className="flex-shrink-0">
                       <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">

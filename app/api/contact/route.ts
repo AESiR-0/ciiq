@@ -55,7 +55,8 @@ export async function POST(request: NextRequest) {
     }
 
     // Log contact form submission for audit
-    console.log(`Contact form submission from: ${sanitizedData.email} (${sanitizedData.name}) from IP: ${request.ip}`);
+    const ip = request.headers.get('x-forwarded-for') || request.headers.get('x-real-ip') || 'unknown';
+    console.log(`Contact form submission from: ${sanitizedData.email} (${sanitizedData.name}) from IP: ${ip}`);
     console.log(`Subject: ${sanitizedData.subject}`);
     console.log(`Message: ${sanitizedData.message.substring(0, 100)}...`);
 

@@ -25,7 +25,6 @@ export function rateLimit(options: RateLimitOptions) {
     ): Promise<RateLimitResult> {
       const key = `${token}:${getClientIP(request)}`;
       const now = Date.now();
-      const windowStart = now - options.interval;
 
       // Clean up expired entries
       for (const [k, v] of cache.entries()) {

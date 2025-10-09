@@ -46,7 +46,8 @@ export async function POST(request: NextRequest) {
     }
 
     // Log subscription attempt for audit
-    console.log(`Newsletter subscription attempt for email: ${sanitizedEmail} from IP: ${request.ip}`);
+    const ip = request.headers.get('x-forwarded-for') || request.headers.get('x-real-ip') || 'unknown';
+    console.log(`Newsletter subscription attempt for email: ${sanitizedEmail} from IP: ${ip}`);
 
     // In production, you would:
     // 1. Store the email in your database

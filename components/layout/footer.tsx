@@ -76,7 +76,7 @@ export function Footer() {
               {footerLinks.company.map((link) => (
                 <li key={link.name}>
                   <Link
-                    href={link.href}
+                    href={link.href as any}
                     className="text-sm text-text-muted hover:text-primary transition-colors"
                   >
                     {link.name}
@@ -93,7 +93,7 @@ export function Footer() {
               {footerLinks.services.map((link) => (
                 <li key={link.name}>
                   <Link
-                    href={link.href}
+                    href={link.href as any}
                     className="text-sm text-text-muted hover:text-primary transition-colors"
                   >
                     {link.name}
@@ -110,7 +110,7 @@ export function Footer() {
               {footerLinks.legal.map((link) => (
                 <li key={link.name}>
                   <Link
-                    href={link.href}
+                    href={link.href as any}
                     className="text-sm text-text-muted hover:text-primary transition-colors"
                   >
                     {link.name}

@@ -147,7 +147,7 @@ export default function Blog() {
         <Section className="bg-surface/30">
           <Container>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {blogPosts.map((post, index) => (
+              {blogPosts.map((post) => (
                 <Card key={post.id} className="hover:border-primary/30 transition-all duration-300 group">
                   <CardHeader className="p-0">
                     <div className="aspect-video bg-surface/50 rounded-t-xl flex items-center justify-center">
