@@ -9,39 +9,39 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card";
 const features = [
   {
     icon: Shield,
-    title: "Secure Verification",
-    description: "Advanced encryption and security protocols ensure your certificates are verified safely and reliably.",
-    benefits: ["End-to-end encryption", "Secure API endpoints", "Audit trail logging"]
+    title: "Cyber Analyst Kickstarter",
+    description: "6 hands-on sessions covering practical aspects of Threat Intelligence basics, real-world threat analysis, and open-source tools.",
+    benefits: ["VirusTotal & Abuse.ch", "Real-world threat analysis", "Open-source tools"]
   },
   {
     icon: Zap,
-    title: "Instant Results",
-    description: "Get immediate verification results with our high-performance infrastructure and optimized database queries.",
-    benefits: ["Sub-second response times", "Real-time processing", "High availability"]
+    title: "Career Mentorship",
+    description: "Personalized roadmap and skillset mapping for students, career switchers, and early professionals.",
+    benefits: ["Domain alignment", "Job role clarity", "WhatsApp community support"]
   },
   {
     icon: Globe,
-    title: "Global Recognition",
-    description: "Internationally recognized verification system trusted by leading cybersecurity organizations worldwide.",
-    benefits: ["ISO compliance", "International standards", "Cross-border verification"]
+    title: "College Programs",
+    description: "Semester-long cybersecurity coaching program for higher education institutions with practical skills training.",
+    benefits: ["SOC analysis", "OSINT training", "Career readiness"]
   },
   {
     icon: Lock,
-    title: "Privacy Protection",
-    description: "Your personal information is protected with industry-leading privacy measures and GDPR compliance.",
-    benefits: ["Data encryption", "Privacy by design", "GDPR compliant"]
+    title: "Threat Intelligence Focus",
+    description: "Specialized training in threat intelligence, incident detection, and dark web awareness for modern defenders.",
+    benefits: ["CTI fundamentals", "Incident response", "Dark web monitoring"]
   },
   {
     icon: CheckCircle,
-    title: "Quality Assurance",
-    description: "Rigorous verification processes ensure only legitimate certificates are validated and recognized.",
-    benefits: ["Multi-layer validation", "Fraud detection", "Quality control"]
+    title: "Practical Learning",
+    description: "Hands-on approach with real-world scenarios, tools, and techniques used by professional cybersecurity teams.",
+    benefits: ["Real-world scenarios", "Professional tools", "Industry practices"]
   },
   {
     icon: Users,
-    title: "Enterprise Ready",
-    description: "Scalable solutions for organizations of all sizes with dedicated support and custom integrations.",
-    benefits: ["Bulk verification", "API integration", "Custom solutions"]
+    title: "Accessible Education",
+    description: "Affordable and actionable cybersecurity education designed for small businesses and non-technical individuals.",
+    benefits: ["Small business focus", "Non-technical friendly", "Affordable pricing"]
   }
 ];
 
@@ -57,11 +57,11 @@ export function Features() {
           className="text-center mb-16 animate-fade-in"
         >
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-text mb-4 animate-slide-up">
-            Why Choose Cyber Intel IQ?
+            Why Choose Cyber Intel IQ Ventures?
           </h2>
           <p className="text-lg text-text-muted max-w-3xl mx-auto animate-slide-up">
-            Our platform combines cutting-edge technology with industry expertise 
-            to provide the most reliable certificate verification system available.
+            We bridge the gap between cybersecurity education, cyber awareness, and real-world job readiness 
+            through practical threat intelligence education and affordable intelligence-driven services.
           </p>
         </motion.div>
 

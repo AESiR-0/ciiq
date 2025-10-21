@@ -22,20 +22,20 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "info@ciiq.com",
-    href: "mailto:info@ciiq.com",
+    value: "enquiry@cyberinteliqventures.com",
+    href: "mailto:enquiry@cyberinteliqventures.com",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+1 (555) 123-4567",
-    href: "tel:+15551234567",
+    value: "+91 91725 31959",
+    href: "tel:+919172531959",
   },
   {
     icon: MapPin,
     label: "Address",
-    value: "123 Cyber Street, Tech City, TC 12345",
-    href: "#",
+    value: "Hinjewadi, Pune-57",
+    href: "https://maps.google.com/?q=Hinjewadi+Pune+57",
   },
 ];
 
@@ -49,11 +49,12 @@ export function Footer() {
             <Link href="/" className="flex items-center space-x-2 mb-4">
               <Shield className="h-8 w-8 text-primary" />
               <span className="font-heading font-bold text-xl text-text">
-                Cyber Intel IQ
+                Cyber Intel IQ Ventures
               </span>
             </Link>
             <p className="text-text-muted text-sm leading-relaxed mb-4">
-              Secure, reliable certificate verification for cybersecurity professionals worldwide.
+              Advancing Threat Intelligence and Blue Team skills through practical 
+              cybersecurity education, training, and mentorship programs.
             </p>
             <div className="space-y-2">
               {contactInfo.map((contact) => (

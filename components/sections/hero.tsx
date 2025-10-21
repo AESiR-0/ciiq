@@ -8,9 +8,9 @@ import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 
 const features = [
-  "Secure Verification",
-  "Instant Results",
-  "Global Recognition",
+  "Threat Intelligence Training",
+  "Blue Team Skills",
+  "Career Mentorship",
 ];
 
 export function Hero() {
@@ -37,9 +37,9 @@ export function Hero() {
                 transition={{ duration: 0.6, delay: 0.1 }}
                 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-text leading-tight animate-slide-up"
               >
-                Verify Your{" "}
+                Advance Your{" "}
                 <span className="text-primary animate-pulse-glow">Cybersecurity</span>{" "}
-                Certificates
+                Career
               </motion.h1>
               
               <motion.p
@@ -48,8 +48,8 @@ export function Hero() {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 className="text-lg md:text-xl text-text-muted leading-relaxed animate-slide-up"
               >
-                Secure, reliable, and instant verification for cybersecurity 
-                professionals worldwide. Trusted by leading organizations.
+                Practical threat intelligence education and affordable 
+                intelligence-driven services for students, professionals, and businesses.
               </motion.p>
             </div>
 
@@ -82,15 +82,15 @@ export function Hero() {
               className="flex flex-col sm:flex-row gap-4 animate-bounce-in"
             >
               <Button asChild variant="cta" size="lg" className="group animate-pulse-glow hover:animate-wiggle">
-                <Link href="/verify">
-                  Verify Certificate
+                <Link href="/about">
+                  Explore Programs
                   <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </Button>
               
               <Button asChild variant="outline" size="lg" className="hover:animate-scale-in">
-                <Link href="/about">
-                  Learn More
+                <Link href="/verify">
+                  Verify Certificate
                 </Link>
               </Button>
             </motion.div>
@@ -109,10 +109,10 @@ export function Hero() {
                   <Shield className="h-8 w-8 text-primary animate-rotate-slow" />
                   <div>
                     <h3 className="font-heading font-semibold text-text">
-                      Certificate Verification
+                      Cyber Analyst Kickstarter
                     </h3>
                     <p className="text-sm text-text-muted">
-                      Enter your certificate ID to verify
+                      6 hands-on sessions covering Threat Intelligence
                     </p>
                   </div>
                 </div>
@@ -121,20 +121,20 @@ export function Hero() {
                   <div className="bg-surface/50 rounded-lg p-4 border border-primary/20">
                     <div className="flex items-center space-x-2 mb-2">
                       <div className="h-2 w-2 bg-success rounded-full"></div>
-                      <span className="text-sm font-medium text-text">Verified</span>
+                      <span className="text-sm font-medium text-text">Threat Intelligence</span>
                     </div>
                     <p className="text-xs text-text-muted">
-                      Certificate ID: VER-2025-0001
+                      Open-source tools & real-world analysis
                     </p>
                   </div>
                   
                   <div className="bg-surface/50 rounded-lg p-4 border border-primary/20">
                     <div className="flex items-center space-x-2 mb-2">
                       <div className="h-2 w-2 bg-warning rounded-full animate-pulse"></div>
-                      <span className="text-sm font-medium text-text">Pending</span>
+                      <span className="text-sm font-medium text-text">Career Mentorship</span>
                     </div>
                     <p className="text-xs text-text-muted">
-                      Certificate ID: PEND-2025-0002
+                      Personalized roadmap & skillset mapping
                     </p>
                   </div>
                 </div>

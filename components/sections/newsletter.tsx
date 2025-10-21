@@ -67,11 +67,11 @@ export function Newsletter() {
         >
           <div className="mb-8">
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-text mb-4">
-              Stay Updated with Cyber Intel IQ
+              Stay Updated with Cyber Intel IQ Ventures
             </h2>
             <p className="text-lg text-text-muted max-w-2xl mx-auto">
-              Get the latest news, security insights, and updates about 
-              cybersecurity certification trends delivered to your inbox.
+              Get the latest news, training updates, and insights about 
+              cybersecurity career development and threat intelligence delivered to your inbox.
             </p>
           </div>
 

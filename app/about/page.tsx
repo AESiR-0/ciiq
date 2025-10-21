@@ -7,79 +7,79 @@ import { Shield, Target, Users, Globe } from "lucide-react";
 
 const team = [
   {
-    name: "Sarah Johnson",
-    role: "CEO & Founder",
-    bio: "Cybersecurity expert with 15+ years in the industry, former CISO at Fortune 500 companies.",
-    image: "/team/sarah.jpg"
+    name: "Rishika Desai",
+    role: "Co-Founder & CEO",
+    bio: "Cybersecurity expert and content creator known for engaging CTI training and mentorship programs. Founder of RishSec brand.",
+    image: "/team/rishika.jpg"
   },
   {
-    name: "Michael Chen",
-    role: "CTO",
-    bio: "Technology leader specializing in secure systems architecture and blockchain verification.",
-    image: "/team/michael.jpg"
+    name: "Training Team",
+    role: "Cyber Analyst Instructors",
+    bio: "Experienced cybersecurity professionals with hands-on experience in threat intelligence, SOC analysis, and incident response.",
+    image: "/team/training.jpg"
   },
   {
-    name: "Dr. Emily Rodriguez",
-    role: "Head of Security",
-    bio: "PhD in Cybersecurity, leading researcher in certificate verification and fraud detection.",
-    image: "/team/emily.jpg"
+    name: "Mentorship Team",
+    role: "Career Coaches",
+    bio: "Industry veterans providing personalized guidance for career development in cybersecurity and threat intelligence.",
+    image: "/team/mentorship.jpg"
   },
   {
-    name: "David Kim",
-    role: "Head of Operations",
-    bio: "Operations expert with extensive experience in scaling verification systems globally.",
-    image: "/team/david.jpg"
+    name: "Academic Partners",
+    role: "College Program Coordinators",
+    bio: "Educational specialists working with higher education institutions to deliver comprehensive cybersecurity programs.",
+    image: "/team/academic.jpg"
   }
 ];
 
 const timeline = [
   {
-    year: "2020",
+    year: "2025",
     title: "Company Founded",
-    description: "Cyber Intel IQ was founded with a vision to revolutionize certificate verification in cybersecurity."
+    description: "Cyber Intel IQ Ventures was co-founded by Rishika Desai to bridge the gap between cybersecurity education and real-world job readiness."
   },
   {
-    year: "2021",
-    title: "First Major Partnership",
-    description: "Partnered with leading cybersecurity organizations to establish verification standards."
+    year: "2025",
+    title: "RishSec Integration",
+    description: "The well-recognized personal brand RishSec, representing Rishika Desai's cybersecurity content and training, was fully integrated into CIIQ."
   },
   {
-    year: "2022",
-    title: "Global Expansion",
-    description: "Expanded operations to serve clients in over 150 countries worldwide."
+    year: "2025",
+    title: "Program Launch",
+    description: "Launched the Cyber Analyst Kickstarter Program with 6 hands-on sessions covering Threat Intelligence basics and real-world analysis."
   },
   {
-    year: "2023",
-    title: "AI Integration",
-    description: "Integrated advanced AI and machine learning for enhanced fraud detection."
+    year: "2025",
+    title: "Mentorship Expansion",
+    description: "Expanded career mentorship programs for students, career switchers, and early professionals with personalized roadmaps."
   },
   {
-    year: "2024",
-    title: "Industry Recognition",
-    description: "Received multiple industry awards for innovation in certificate verification."
+    year: "2025",
+    title: "College Partnerships",
+    description: "Established semester-long cybersecurity coaching programs for higher education institutions with practical skills training."
   }
 ];
 
 const values = [
   {
     icon: Shield,
-    title: "Security First",
-    description: "We prioritize security in everything we do, ensuring the highest levels of protection for all data and transactions."
+    title: "Practical Learning",
+    description: "We focus on hands-on, real-world cybersecurity skills that prepare students for actual job requirements and industry challenges."
   },
   {
     icon: Target,
-    title: "Excellence",
-    description: "We strive for excellence in our services, continuously improving our platform and processes."
+    title: "Accessible Education",
+    description: "We make cybersecurity education affordable and actionable for small businesses, aspiring professionals, and non-technical individuals."
   },
   {
     icon: Users,
-    title: "Trust",
-    description: "We build trust through transparency, reliability, and consistent delivery of our services."
+    title: "Mentorship Focus",
+    description: "We provide personalized guidance and career roadmaps to help students navigate their cybersecurity career journey successfully."
   },
   {
     icon: Globe,
-    title: "Global Impact",
-    description: "We believe in making cybersecurity more accessible and verifiable worldwide."
+    title: "Threat Intelligence",
+    description: "We specialize in advancing Threat Intelligence and Blue Team skills through practical training and real-world scenarios."
   }
 ];
 
@@ -93,12 +93,12 @@ export default function About() {
           <Container>
             <div className="text-center max-w-4xl mx-auto">
               <h1 className="text-4xl md:text-5xl font-heading font-bold text-text mb-6">
-                About Cyber Intel IQ
+                About Cyber Intel IQ Ventures
               </h1>
               <p className="text-xl text-text-muted leading-relaxed">
-                We are the leading platform for cybersecurity certificate verification, 
-                trusted by professionals and organizations worldwide to validate credentials 
-                and ensure the integrity of the cybersecurity workforce.
+                We are a cybersecurity training and intelligence company, focused on advancing 
+                Threat Intelligence and Blue Team skills for students, professionals, and 
+                early-stage businesses.
               </p>
             </div>
           </Container>
@@ -113,14 +113,13 @@ export default function About() {
                   Our Mission
                 </h2>
                 <p className="text-lg text-text-muted leading-relaxed">
-                  To create a more secure digital world by providing reliable, 
-                  instant, and globally recognized certificate verification services 
-                  that help organizations validate the credentials of their cybersecurity workforce.
+                  To bridge the gap between cybersecurity education, cyber awareness, and real-world 
+                  job readiness, especially for those often overlooked: small businesses, aspiring 
+                  professionals, and non-technical individuals.
                 </p>
                 <p className="text-text-muted leading-relaxed">
-                  We believe that trust in cybersecurity professionals starts with 
-                  verifiable credentials. Our platform ensures that certificates 
-                  are authentic, current, and recognized by industry standards.
+                  We aim to train, track, and transform future defenders through practical threat 
+                  intelligence education and affordable intelligence-driven services.
                 </p>
               </div>
               <div className="glass-panel p-8 rounded-2xl">
@@ -128,20 +127,20 @@ export default function About() {
                   <div className="text-center">
                     <Shield className="h-12 w-12 text-primary mx-auto mb-4" />
                     <h3 className="text-xl font-heading font-semibold text-text mb-2">
-                      Secure by Design
+                      Training Excellence
                     </h3>
                     <p className="text-text-muted text-sm">
-                      Built with security as the foundation
+                      Practical skills for real-world cybersecurity
                     </p>
                   </div>
                   <div className="grid grid-cols-2 gap-4 text-center">
                     <div>
-                      <div className="text-2xl font-heading font-bold text-primary mb-1">99.9%</div>
-                      <div className="text-sm text-text-muted">Uptime</div>
+                      <div className="text-2xl font-heading font-bold text-primary mb-1">6</div>
+                      <div className="text-sm text-text-muted">Sessions</div>
                     </div>
                     <div>
-                      <div className="text-2xl font-heading font-bold text-primary mb-1">50K+</div>
-                      <div className="text-sm text-text-muted">Verified</div>
+                      <div className="text-2xl font-heading font-bold text-primary mb-1">500+</div>
+                      <div className="text-sm text-text-muted">Students</div>
                     </div>
                   </div>
                 </div>

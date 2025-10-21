@@ -8,9 +8,9 @@ import { Section } from "@/components/ui/section";
 import { Button } from "@/components/ui/button";
 
 const stats = [
-  { icon: Users, value: "50,000+", label: "Verified Professionals" },
-  { icon: Award, value: "99.9%", label: "Verification Accuracy" },
-  { icon: Target, value: "150+", label: "Countries Served" }
+  { icon: Users, value: "500+", label: "Students Trained" },
+  { icon: Award, value: "6", label: "Hands-on Sessions" },
+  { icon: Target, value: "2025", label: "Founded" }
 ];
 
 export function AboutSnippet() {
@@ -28,18 +28,18 @@ export function AboutSnippet() {
           >
             <div className="space-y-4">
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-text">
-                Trusted by Cybersecurity Professionals Worldwide
+                Advancing Threat Intelligence & Blue Team Skills
               </h2>
               <p className="text-lg text-text-muted leading-relaxed">
-                Cyber Intel IQ is the leading platform for certificate verification 
-                in the cybersecurity industry. We provide secure, reliable, and 
-                instant verification services that help organizations validate 
-                the credentials of their workforce.
+                Cyber Intel IQ Ventures is a cybersecurity training and intelligence company, 
+                focused on advancing Threat Intelligence and Blue Team skills for students, 
+                professionals, and early-stage businesses.
               </p>
               <p className="text-text-muted leading-relaxed">
-                Our mission is to create a more secure digital world by ensuring 
-                that cybersecurity professionals have verifiable credentials that 
-                can be trusted by employers, clients, and regulatory bodies.
+                Co-founded in 2025 by Rishika Desai, we exist to bridge the gap between 
+                cybersecurity education, cyber awareness, and real-world job readiness, 
+                especially for those often overlooked: small businesses, aspiring professionals, 
+                and non-technical individuals.
               </p>
             </div>
 
@@ -87,10 +87,10 @@ export function AboutSnippet() {
               <div className="space-y-6">
                 <div className="text-center">
                   <h3 className="text-xl font-heading font-semibold text-text mb-2">
-                    Our Impact
+                    Our Programs
                   </h3>
                   <p className="text-text-muted text-sm">
-                    Trusted by leading organizations worldwide
+                    Training the next generation of cybersecurity defenders
                   </p>
                 </div>
                 
@@ -98,25 +98,25 @@ export function AboutSnippet() {
                   <div className="flex items-center justify-between p-4 bg-surface/50 rounded-lg border border-primary/20">
                     <div className="flex items-center space-x-3">
                       <div className="h-3 w-3 bg-success rounded-full"></div>
-                      <span className="text-sm font-medium text-text">Fortune 500 Companies</span>
+                      <span className="text-sm font-medium text-text">Cyber Analyst Kickstarter</span>
                     </div>
-                    <span className="text-sm text-text-muted">200+</span>
+                    <span className="text-sm text-text-muted">6 Sessions</span>
                   </div>
                   
                   <div className="flex items-center justify-between p-4 bg-surface/50 rounded-lg border border-primary/20">
                     <div className="flex items-center space-x-3">
                       <div className="h-3 w-3 bg-primary rounded-full"></div>
-                      <span className="text-sm font-medium text-text">Government Agencies</span>
+                      <span className="text-sm font-medium text-text">Career Mentorship</span>
                     </div>
-                    <span className="text-sm text-text-muted">50+</span>
+                    <span className="text-sm text-text-muted">1-on-1</span>
                   </div>
                   
                   <div className="flex items-center justify-between p-4 bg-surface/50 rounded-lg border border-primary/20">
                     <div className="flex items-center space-x-3">
                       <div className="h-3 w-3 bg-cta rounded-full"></div>
-                      <span className="text-sm font-medium text-text">Educational Institutions</span>
+                      <span className="text-sm font-medium text-text">College Programs</span>
                     </div>
-                    <span className="text-sm text-text-muted">300+</span>
+                    <span className="text-sm text-text-muted">Semester-long</span>
                   </div>
                 </div>
               </div>

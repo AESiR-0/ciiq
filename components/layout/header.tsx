@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 const navigation = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
-  { name: "Blog", href: "/blog" },
+  { name: "Programs", href: "/blog" },
   { name: "Verify Certificate", href: "/verify" },
   { name: "Contact Us", href: "/contact" },
 ];
@@ -27,9 +27,9 @@ export function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2 group animate-bounce-in">
             <Shield className="h-8 w-8 text-primary group-hover:text-cta transition-colors animate-rotate-slow" />
-            <span className="font-heading font-bold text-xl text-text group-hover:animate-wiggle">
-              Cyber Intel IQ
-            </span>
+              <span className="font-heading font-bold text-xl text-text group-hover:animate-wiggle">
+                Cyber Intel IQ Ventures
+              </span>
           </Link>
 
           {/* Desktop Navigation */}

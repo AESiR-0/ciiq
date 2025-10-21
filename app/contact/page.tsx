@@ -26,29 +26,29 @@ const contactInfo = [
   {
     icon: Mail,
     title: "Email",
-    value: "info@ciiq.com",
-    href: "mailto:info@ciiq.com",
+    value: "enquiry@cyberinteliqventures.com",
+    href: "mailto:enquiry@cyberinteliqventures.com",
     description: "Send us an email and we'll respond within 24 hours"
   },
   {
     icon: Phone,
     title: "Phone",
-    value: "+1 (555) 123-4567",
-    href: "tel:+15551234567",
-    description: "Call us during business hours (9 AM - 6 PM EST)"
+    value: "+91 91725 31959",
+    href: "tel:+919172531959",
+    description: "Call us during business hours (9 AM - 6 PM IST)"
   },
   {
     icon: MapPin,
     title: "Address",
-    value: "123 Cyber Street, Tech City, TC 12345",
-    href: "#",
+    value: "Hinjewadi, Pune-57",
+    href: "https://maps.google.com/?q=Hinjewadi+Pune+57",
     description: "Visit our headquarters in Tech City"
   },
   {
     icon: MessageCircle,
     title: "WhatsApp",
-    value: "+1 (555) 123-4567",
-    href: "https://wa.me/15551234567",
+    value: "+91 91725 31959",
+    href: "https://wa.me/919172531959",
     description: "Chat with us on WhatsApp for quick support"
   }
 ];
@@ -128,11 +128,11 @@ export default function Contact() {
                 className="space-y-6"
               >
                 <h1 className="text-4xl md:text-5xl font-heading font-bold text-text">
-                  Contact Us
+                  Contact Cyber Intel IQ Ventures
                 </h1>
                 <p className="text-xl text-text-muted leading-relaxed">
-                  Get in touch with our team. We're here to help with any questions 
-                  about certificate verification, technical support, or general inquiries.
+                  Have questions about our training programs or want to collaborate? 
+                  We'd love to hear from you and help you advance your cybersecurity career.
                 </p>
               </motion.div>
             </div>
