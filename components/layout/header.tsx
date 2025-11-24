@@ -1,11 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Shield } from "lucide-react";
+import { Menu, X, Shield, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
+import { GlossaryModal } from "@/components/ui/glossary-modal";
 import { cn } from "@/lib/utils";
 
 const navigation = [
@@ -18,7 +19,21 @@ const navigation = [
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [glossaryOpen, setGlossaryOpen] = useState(false);
   const pathname = usePathname();
+
+  // Handle Ctrl+K shortcut
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === "k") {
+        e.preventDefault();
+        setGlossaryOpen((prev) => !prev);
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
 
   return (
     <header className="sticky top-0 z-50 bg-bg/80 backdrop-blur-md border-b border-primary/10 animate-slide-down">
@@ -50,8 +65,21 @@ export function Header() {
             ))}
           </div>
 
-          {/* CTA Button */}
+          {/* Search & CTA Buttons */}
           <div className="hidden md:flex items-center space-x-4">
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => setGlossaryOpen(true)}
+              className="flex items-center space-x-2 text-text-muted hover:text-primary"
+              aria-label="Search glossary"
+            >
+              <Search className="h-4 w-4" />
+              <span className="hidden lg:inline">Search Glossary</span>
+              <kbd className="hidden lg:inline-flex items-center px-2 py-1 text-xs font-mono bg-surface border border-primary/20 rounded">
+                Ctrl K
+              </kbd>
+            </Button>
             <Button asChild variant="cta" size="sm">
               <Link href="/verify">Verify Now</Link>
             </Button>
@@ -99,6 +127,18 @@ export function Header() {
                   {item.name}
                 </Link>
               ))}
+              <Button
+                variant="ghost"
+                size="sm"
+                onClick={() => {
+                  setGlossaryOpen(true);
+                  setMobileMenuOpen(false);
+                }}
+                className="w-full flex items-center justify-center space-x-2 text-text-muted hover:text-primary"
+              >
+                <Search className="h-4 w-4" />
+                <span>Search Glossary</span>
+              </Button>
               <Button asChild variant="cta" size="sm" className="w-full">
                 <Link href="/verify">Verify Now</Link>
               </Button>
@@ -106,6 +146,12 @@ export function Header() {
           </div>
         )}
       </Container>
+
+      {/* Glossary Modal */}
+      <GlossaryModal
+        isOpen={glossaryOpen}
+        onClose={() => setGlossaryOpen(false)}
+      />
     </header>
   );
 }

@@ -1,0 +1,302 @@
+APT (Advanced Persistent Threat),A stealthy and continuous hacking process often carried out by a nation-state or group targeting a specific organization or sector.
+Attack Surface,All possible points where an attacker could try to enter or extract data from a system.
+Attribution,The process of identifying who is behind a cyberattack.
+Campaign,"A series of attacks linked by shared characteristics, such as tactics, tools, or goals."
+Command and Control (C2/C&C),Infrastructure used by attackers to remotely control infected systems.
+CVE (Common Vulnerabilities and Exposures),A public list of known software vulnerabilities.
+Cyber Kill Chain,A model that outlines the steps attackers take from reconnaissance to data theft.
+Collection,"Gathering raw threat data from sources like logs, dark web, or OSINT feeds."
+Containment,Steps taken to limit the impact of an attack once it's detected.
+Critical Infrastructure,"Vital systems and assets (e.g., electricity, banking) that, if disrupted, would affect national security or safety."
+Dark Web,"Hidden part of the internet where illegal or illicit activity often occurs, including cybercrime marketplaces."
+DDoS (Distributed Denial of Service),An attack that overwhelms a system or website with traffic to make it unavailable.
+Detection Rules,Rules created in security tools to identify suspicious behavior or indicators.
+Dwell Time,The amount of time an attacker remains undetected in a network.
+Exploit,A piece of code or technique used to take advantage of a vulnerability.
+Firewall,A security tool that controls incoming and outgoing network traffic.
+False Positive,An alert that appears to be malicious but is actually harmless.
+Feed (TI Feed),"A stream of threat data, often real-time, such as IOCs, from providers."
+Footprinting,Gathering information about a target system before launching an attack.
+Forensics,The process of analyzing systems and data after an incident to determine what happened.
+Hash,"A digital fingerprint of a file or data, used to identify it uniquely."
+IOC (Indicator of Compromise),"Data artifacts (e.g., IPs, domains, hashes) that suggest a system has been compromised."
+Intelligence,Processed and contextualized information used to make security decisions.
+Intelligence Lifecycle,"The five-phase process of producing threat intelligence: Direction, Collection, Processing, Analysis, and Dissemination."
+IP Address,A unique number that identifies a device on the internet.
+Malware,"Malicious software like viruses, trojans, ransomware, or spyware."
+MITRE ATT&CK,A knowledge base of adversary tactics and techniques based on real-world observations.
+Log Analysis,Reviewing system logs to detect suspicious or malicious activity.
+Lateral Movement,When attackers move within a network after gaining initial access.
+Leak Site,A website (often on the dark web) where attackers publish stolen data.
+Open Source Intelligence (OSINT),Publicly available data collected from the internet for intelligence purposes.
+Payload,The part of malware designed to perform the malicious action.
+Persistence,Techniques used by attackers to maintain access to a compromised system.
+Phishing,A method of tricking people into revealing sensitive information via fake emails or messages.
+Pivoting,Using one compromised system to access other parts of the network.
+Playbook,"A documented, repeatable process for responding to a specific type of threat."
+RAT (Remote Access Trojan),Malware that allows attackers to control infected systems remotely.
+Reconnaissance,The early stage of an attack where the attacker gathers information about the target.
+Risk,The potential for loss or damage when a threat exploits a vulnerability.
+Ransomware,Malware that locks or encrypts data and demands payment to unlock it.
+Sandbox,A secure environment used to test and analyze suspicious files or behavior.
+Signature,A unique identifier of known malware used by antivirus or detection tools.
+SOC (Security Operations Center),A dedicated team that monitors and responds to cybersecurity threats.
+STIX (Structured Threat Information eXpression),A standardized format for sharing threat intelligence.
+Tactic,"A high-level goal or behavior in an attack (e.g., privilege escalation)."
+Technique,"A specific method used to achieve a tactic (e.g., pass-the-hash)."
+Threat Actor,"A person or group behind a cyberattack (e.g., hacker group, insider, state-sponsored)."
+Threat Hunting,Proactive search for hidden threats in a network.
+Threat Intelligence Platform (TIP),"A system used to aggregate, analyze, and manage threat data."
+Zero Day,A vulnerability that is unknown to the software vendor and exploited before a fix is available.
+Adversary,A person or group that poses a threat by attempting unauthorized access or damage.
+Alert,A notification about a detected security issue or potential threat.
+Anomaly,"An unusual pattern in system behavior, possibly indicating malicious activity."
+APT (Advanced Persistent Threat),A prolonged targeted cyberattack by skilled threat actors.
+Asset,"Any data, device, or system valuable to an organization."
+Attack Surface,All possible ways an attacker could gain unauthorized access.
+Attribution,Linking a cyberattack to a specific actor or group.
+Audit Log,A record of system activity used to detect suspicious events.
+Backdoor,A hidden method of bypassing security to gain access to a system.
+Blacklist,"A list of entities (IPs, domains) blocked due to malicious behavior."
+Botnet,A network of infected devices controlled remotely by an attacker.
+Brute Force Attack,Guessing passwords or keys until the correct one is found.
+Campaign,A coordinated series of cyberattacks sharing common traits.
+C2 (Command and Control),The infrastructure used by attackers to control compromised systems.
+Certificate Pinning,A security measure to prevent SSL certificate spoofing.
+Clickjacking,Trickery that fools users into clicking something different than intended.
+Collection,Gathering of raw threat data from various sources.
+Containment,The process of limiting the spread of a cyberattack.
+CVE (Common Vulnerabilities and Exposures),A database of publicly disclosed software flaws.
+Cyber Kill Chain,A model outlining stages of a cyberattack.
+Dark Web,A hidden layer of the internet used for illicit activities.
+Data Breach,Unauthorized access to confidential data.
+DDoS (Distributed Denial of Service),Overwhelming a system with traffic to render it unavailable.
+Detection Rule,A pre-defined condition to identify malicious activity.
+Decryption,Converting encrypted data back into its readable form.
+Digital Forensics,Investigating and analyzing cyber incidents post-attack.
+Disinformation,False information deliberately spread to mislead.
+DNS Spoofing,Redirecting web traffic by corrupting DNS entries.
+Dwell Time,Time between a breach and its detection.
+Encryption,Scrambling data to protect it from unauthorized access.
+Endpoint,"Any device connected to a network (laptop, mobile, etc.)."
+Evasion,Techniques used by malware to avoid detection.
+Exploit,Code used to take advantage of a vulnerability.
+Exposure,The state of being open to attack or compromise.
+Feed (TI Feed),A stream of threat indicators provided by vendors.
+Firewall,A tool that filters incoming and outgoing network traffic.
+Footprinting,The process of collecting information on a target system.
+Fraudulent Domain,A fake domain mimicking a legitimate one for malicious use.
+False Positive,A benign activity wrongly flagged as malicious.
+Geolocation,Mapping IPs to physical locations to analyze attack origins.
+Hacktivist,A cybercriminal motivated by social or political causes.
+Hash,A digital fingerprint used to verify data integrity.
+Honeypot,A decoy system used to lure and study attackers.
+Hostname,The name assigned to a device in a network.
+Humint,Intelligence gathered from human sources.
+IOC (Indicator of Compromise),Clues that indicate a system is compromised.
+IMINT,"Imagery intelligence, often used for surveillance analysis."
+IP Address,A unique identifier for devices on a network.
+Insider Threat,A threat from within the organization.
+Intelligence,Contextualized information that supports decision-making in security.
+Intelligence Cycle,The 5-phase process of developing threat intelligence.
+Intrusion,Unauthorized access to a system or network.
+IOA (Indicator of Attack),Behavioral signs of an attack in progress.
+IR (Incident Response),Steps taken to address and manage a security breach.
+Keylogger,Malware that records keystrokes to steal information.
+Leak Site,A platform (often on dark web) where stolen data is posted.
+Lateral Movement,Moving from one part of a network to another post-breach.
+Log Analysis,Inspecting system logs to uncover malicious activity.
+Malware,"Software designed to cause harm (e.g., virus, trojan, ransomware)."
+Man-in-the-Middle Attack (MITM),Intercepting communication between two parties.
+NOC (Network Operations Center),The team that oversees and maintains network health.
+OSINT (Open Source Intelligence),Intelligence from publicly available sources.
+Payload,The malicious part of malware.
+Patch Management,Updating software to fix vulnerabilities.
+Passive DNS,Historical DNS records used in threat research.
+Phishing,Fraudulent emails/messages used to steal information.
+Pivoting,Using one compromised system to infiltrate another.
+Policy Violation,Breach of internal rules or protocols.
+Privilege Escalation,Gaining higher-level access than authorized.
+Proxy Server,A server acting as a bridge between users and the internet.
+Ransomware,Malware that encrypts data and demands payment.
+Reconnaissance,The process of gathering intel before launching an attack.
+Red Team,Ethical hackers simulating attacks to test security.
+Reputation Score,A score assigned to IPs/domains indicating risk level.
+Risk Assessment,Evaluating threats and vulnerabilities to determine potential impact.
+Rootkit,Malware designed to gain unauthorized root-level access.
+Rule-Based Detection,Detection based on predefined patterns or signatures.
+RAT (Remote Access Trojan),Malware that allows remote control of a device.
+Reversing,Analyzing malware to understand its function.
+SIEM (Security Information and Event Management),A tool that aggregates and analyzes logs for threat detection.
+SOC (Security Operations Center),"The team monitoring, detecting, and responding to threats."
+STIX (Structured Threat Information eXpression),A standardized format for sharing threat intel.
+Sandboxing,Isolating suspicious files to observe their behavior.
+Script Kiddie,An unskilled hacker using existing tools/scripts.
+Signature-Based Detection,Identifying threats using known patterns.
+Smishing,Phishing via SMS.
+Spear Phishing,A targeted phishing attack on specific individuals.
+Spyware,Malware that collects data without the user’s consent.
+Supply Chain Attack,An attack via a third-party vendor or software.
+Tactics,"High-level objectives used in attacks (e.g., credential access)."
+Techniques,Specific methods used to carry out tactics.
+Threat Actor,An individual or group conducting cyberattacks.
+Threat Feed,Ongoing data stream with IOCs and malicious activity updates.
+Threat Hunting,Actively searching for threats in the environment.
+Threat Landscape,The overall view of current threats and risks.
+Threat Modeling,Predicting potential attack methods on a system.
+"TTPs (Tactics, Techniques, and Procedures)",The behavior and methods of threat actors.
+Triage,Prioritizing alerts based on severity and risk.
+URL Filtering,Blocking malicious or unauthorized websites.
+Whitelisting,"Allowing only pre-approved apps, IPs, or domains."
+Zero Day,A vulnerability exploited before a fix is available.
+NRD (Newly Registered Domain),"A domain that has been registered recently and is often used in phishing, scams, or malware campaigns."
+Typosquatting,"Registering domains with slight spelling errors of popular brands (e.g., “facebo0k.com”) to deceive users."
+Sinkhole,A server that redirects malicious traffic to a controlled environment to analyze and neutralize threats.
+Deconfliction,Coordination between multiple security teams or researchers to avoid overlap or disruption during investigations.
+Diamond Model,"An analysis framework showing the relationship between adversary, capability, infrastructure, and victim."
+Pretexting,A social engineering tactic where the attacker fabricates a scenario to gain trust or sensitive info.
+Threat Score,"A numerical value assigned to an indicator (IP, hash, etc.) that reflects its malicious potential."
+Flash Report,A quick intelligence summary shared with stakeholders during or immediately after an incident.
+Credential Stuffing,Using previously leaked username-password combos to breach accounts through automation.
+Paste Site,"A website (like Pastebin) where attackers post stolen data, tools, or messages. Often used for leaks or C2s."
+Threat Intelligence Platform (TIP),"A system used to manage, enrich, and correlate threat data and indicators."
+DARKINT,"Intelligence gathered from dark web sources, forums, leak sites, and marketplaces."
+PreCrime Intelligence,Predictive threat intelligence meant to detect adversaries before they execute attacks.
+Botnet Takedown,Coordinated operation to disrupt or dismantle malicious botnet infrastructure.
+Smokescreening,"When threat actors generate noise (e.g., fake alerts or DDoS) to distract defenders from a more serious attack."
+Chatter Monitoring,"Tracking threat actor discussions across forums, Telegram, dark web to predict upcoming attacks."
+YARA Rules,Custom pattern-matching rules used to identify malware files or behaviors.
+STIX Lite,"A simplified version of the STIX format, used for faster threat intel sharing."
+Threat Taxonomy,"Categorization system used to organize threats by type, actor, or impact."
+Contextual Enrichment,Adding metadata or related info to raw threat indicators to make them actionable.
+Threat Research,"The discipline of investigating emerging threats, actor behavior, malware evolution, and TTPs."
+Domain Shadowing,Hijacking subdomains of a legitimate domain to host malicious content.
+IP Geofencing,Blocking or allowing IP traffic based on geographic origin.
+Fakeware,"Fake software posing as legitimate tools, usually to deliver malware or adware."
+Threat Lifecycle Management (TLM),"A structured process to collect, analyze, operationalize, and review threat intelligence."
+Infrastructure-as-a-Service (IaaS) Abuse,"Misuse of cloud providers (e.g., AWS, Azure) by attackers to host C2 servers or distribute malware."
+Dwell Time Reduction,Strategies or tools used to decrease the time an attacker remains undetected in a network.
+Bulletproof Hosting,"Hosting services that ignore abuse complaints, often used by cybercriminals to host phishing or malware content."
+Threat Pivoting,"Investigating related IOCs or infrastructure from a single data point (e.g., pivoting from domain to IP to AS number)."
+Dark Web Cartel,"A structured group of threat actors operating on underground forums, often selling drugs, stolen data, or malware."
+Threat Signature Evasion,Techniques used by malware to avoid detection by altering known patterns.
+First Seen / Last Seen,Timestamp metadata for IOCs used to track freshness and lifecycle of an indicator.
+Reputation Decay,"The decrease in malicious score of an IOC over time, often used in risk scoring models."
+Threat Observatory,"A central platform that monitors internet-scale threats in real-time (e.g., Censys, Shodan)."
+Adversary Simulation,Controlled red-teaming exercises that simulate real-world attacker TTPs to test defenses.
+Hybrid Threat Actor,"Groups that blend cyber and physical threats, or mix state and cybercriminal motivations."
+Dropper,A lightweight program used to install more complex malware on a target system.
+Disruptionware,"Malware specifically designed to disrupt business operations (e.g., destructive ransomware)."
+Masquerading,"When malware or actors disguise themselves as legitimate files, apps, or services."
+Asymmetric Warfare,"When threat actors use unconventional, low-cost methods (phishing, malware) to attack stronger opponents (e.g., nation-states)."
+Data Poisoning,Deliberately inserting misleading or fake data into datasets to confuse AI or analytics.
+Threat Calibration,"Assessing the severity, likelihood, and impact of a threat based on intelligence inputs."
+Actor Alias Tracking,Monitoring different usernames and handles used by the same threat actor across platforms.
+Exfiltration Channel,"The specific method used to sneak stolen data out of the victim network (e.g., DNS tunneling)."
+Digital Risk Protection (DRP),The proactive identification of threats to an organization’s digital assets outside the perimeter.
+Kill Chain Deviation,"When threat actors skip, rearrange, or repeat stages of the cyber kill chain, making detection harder."
+Data Lake Enrichment,"Using threat intel to enhance large-scale log storage and analytics platforms (e.g., in Splunk or ELK)."
+Cluster Analysis,"Grouping similar threat events (e.g., phishing domains, malware samples) to identify campaigns."
+Fake Decryption Tool,A scam tool offered on dark web forums claiming to decrypt ransomware for a price — often just another scam.
+Campaign Rebranding,"When a known threat group changes tactics, tools, infrastructure, or aliases to appear as a “new” actor."
+Term,Definition
+Alias Correlation,The process of linking multiple usernames or identities (aliases) used by the same threat actor across forums and platforms.
+Onion Service,"A .onion address hosted on the Tor network, used for anonymity and dark web hosting."
+Deep Paste Monitoring,"Tracking pastebin-like platforms (surface + dark web) where credentials, data dumps, or internal leaks are posted."
+Handle Hijacking,When a threat actor takes over or reuses a popular dark web alias to build reputation or impersonate.
+Reputation Farming,"The act of building trust in underground communities by contributing tools, leaks, or tutorials — to later sell scams or malware."
+Exit Scam,"When a marketplace or seller on the dark web disappears with user funds, often in cryptocurrency."
+Vendor Profile,"A threat actor’s shopfront identity on a marketplace or forum, showcasing offerings like malware, data, or services."
+Darknet Forum Intel (DFI),"Intelligence derived from cybercrime forums, marketplaces, or dark web discussions."
+Dead Drop,A pre-agreed online or offline spot (including cloud services or Tor drop sites) to exchange files/data anonymously.
+Cryptocurrency Tumbler,A tool used to anonymize cryptocurrency transactions by mixing them with others — often used in laundering ransom payments.
+Broker Breach Channel,"Telegram, dark web, or I2P groups that act as intermediaries to sell stolen databases or credentials."
+Data Skimming Toolkit,A kit sold on the dark web that includes prebuilt malware or JS code to skim card data from e-commerce platforms.
+Hidden Wiki,"A user-curated Tor directory listing .onion links to forums, shops, and illicit services."
+Forum Ban Wave,A security crackdown or purge where a dark web forum bans suspected law enforcement accounts.
+Proof Pack,"A zipped folder uploaded on leak sites or forums containing sample files (e.g., 100 rows from a breached database) to prove authenticity."
+Admin Leak,"When insider access or credentials of a dark web forum admin are leaked, often resulting in forum collapse."
+Telegram OSINT,Gathering intelligence from public and private Telegram channels used by threat actors.
+Clearnet Mirror,A regular surface web version of a dark web site used as bait or convenience.
+I2P Network,"An anonymous peer-to-peer network similar to Tor, used for covert communication and hidden services."
+Marketplace Escrow,A system where payments are held by the platform until the buyer confirms delivery — common in cybercrime markets.
+Darknet Doxing Kit,"A bundle sold on forums that includes scraping tools, OSINT links, and tips to perform doxing attacks."
+Pseudonymous Identity,A long-term online identity not tied to real-world names but consistent in behavior across platforms.
+Dark Leak-as-a-Service (DLaaS),Offering of private data leaks or breaches as a subscription or pay-per-download model.
+Forum Intelligence Burnout,When an analyst tracking too many dark web forums suffers from intel overload or psychological fatigue.
+One-Time Vendor,A new or burner account on dark markets that sells a single product (often fake) before disappearing.
+Playbook,"A structured, repeatable sequence of steps for responding to specific threats or scenarios (e.g., phishing playbook). Often automated in SOAR platforms."
+Enrichment,"The process of adding contextual data (e.g., ASN, WHOIS, geolocation) to raw indicators to make them more actionable."
+Deconfliction Window,A time frame where teams agree to pause operations to avoid conflict during threat actor engagement or takedown.
+Heatmap (TTP Heatmap),"A visual matrix showing frequency of techniques used across campaigns or actors, often tied to MITRE ATT&CK."
+Actor Profile,"A structured intelligence document summarizing a threat actor’s TTPs, motivations, aliases, IOCs, and historical activity."
+Enclave,"A logically isolated environment (network, data, team) used for sensitive threat intel work."
+Pivoting Point,"A key IOC or clue (IP, hash, domain) that allows analysts to uncover related artifacts or infrastructure."
+Confidence Score,"A subjective or calculated metric showing how sure analysts are about an IOC or attribution (e.g., “Medium Confidence: 60%”)."
+Alert Fatigue,"The burnout analysts face from dealing with high volumes of repetitive, low-fidelity alerts."
+Chained TTPs,"When attackers combine multiple techniques (e.g., spear phishing + privilege escalation + exfiltration) into one seamless campaign."
+Suppression Rule,A filter applied to reduce noise by ignoring known or safe events in SIEMs or detection engines.
+Adversary Mapping,"Matching observed behavior (logs, IOCs, incidents) to known actors based on historical TTP patterns."
+Drift,"When playbooks, detection rules, or intel gradually become outdated as attackers evolve their methods."
+Operational Intelligence (OPINT),"Real-time, short-term intel used to support ongoing security operations or investigations."
+Strategic Intelligence,"Long-term, big-picture insights about threat trends, actor motivations, or geopolitical risk."
+Tactical Intelligence,"Technical indicators and signatures used for immediate defense (e.g., IOCs, YARA rules)."
+Intel Gap,A blind spot in knowledge where more collection is needed to complete an investigation or hypothesis.
+Maturity Model,A framework (like CMMI or CTI Maturity Model) that shows how advanced an organization is in threat intelligence practices.
+Adversary Emulation Plan,A custom scenario designed to mimic real-world actors and test defenses during red teaming.
+Victimology,"The study of who is being targeted (industries, regions, companies) and why — often tied to actor profiling."
+IOC Aging,"The process of tracking when indicators lose relevance or risk level over time (e.g., 6-month-old IP blocklist)."
+Threat Funnel,"A model to track how raw data narrows down into relevant intelligence through collection, triage, and analysis."
+Malware Lineage,"The genetic or code-based evolution of malware families, like a family tree of variants."
+Security Debt,The accumulation of unresolved vulnerabilities or gaps that build over time and increase exposure.
+Detection Engineering,"The practice of designing and fine-tuning rules, queries, and logic to detect malicious behavior effectively."
+Collection Plan,"A structured document outlining what data sources an analyst needs to collect intelligence from, based on stakeholder needs."
+Fusion Center,"A team or platform that combines threat intel with other security functions like SOC, DFIR, vulnerability management, etc."
+Course of Action (COA),"Recommended steps (technical, operational, strategic) in response to a threat or actor. Often part of a CTI report."
+Dissemination,The final step in the intelligence lifecycle where analyzed intelligence is delivered to the appropriate stakeholder.
+Campaign Correlation,"The process of connecting related attacks over time using shared TTPs, infrastructure, malware, or victimology."
+Obfuscation,"Methods used by attackers to hide their code, infrastructure, or identity (e.g., base64 encoding, traffic encryption)."
+OpenCTI,A popular open-source platform for managing and sharing threat intelligence (alternative to commercial TIPs).
+Flash Intel Update,"A quick-turnaround brief created when urgent new threats or zero-days are discovered, shared to decision-makers."
+False Flag Operation,An attacker trying to imitate another threat actor or nation-state to mislead attribution.
+WHOIS History,"The historical registration data of domains — often used to track ownership, infrastructure reuse, or domain churn."
+Sinkholing,Diverting malicious domains or IPs to controlled servers (often by CERTs or vendors) to prevent harm and collect telemetry.
+Dark Web Vouch System,A reputation system where trusted members must vouch for newcomers to access elite underground forums.
+CTI vs Threat Data,"CTI is contextualized, decision-support intelligence; threat data is raw logs, IOCs, and feeds without meaning."
+Threat Validation,"The process of confirming whether an IOC, threat report, or actor activity is still relevant or active."
+Indicator Lifecycle,"The birth, operational usage, decay, and retirement of threat indicators over time."
+Intel Requirement (IR),"A question or goal that drives the collection and analysis of threat intelligence (e.g., “Are we being targeted by X?”)."
+Actor Playbook,"A documented behavioral profile of how a threat actor typically conducts operations, based on known attacks."
+Initial Access Vector (IAV),"The method by which a threat actor first enters a target environment (e.g., phishing, RDP brute-force)."
+Auto Pivoting,"Using platforms like Maltego, IntelOwl, or SpiderFoot to automatically discover related IOCs or connections."
+Content Injection,"Attackers inserting malicious scripts into legitimate sites, forums, or CMS platforms to steal or redirect data."
+Telemetry Gaps,"Areas in a network or detection strategy where visibility is missing, making it harder to detect or attribute attacks."
+Attack Infrastructure,"The total digital toolkit and online assets (C2s, proxies, fake sites) used by an attacker to launch a campaign."
+Threat Intel Newsletter,Internal or external digest that curates weekly/monthly threat insights for stakeholders — often written by junior analysts.
+Pivot Source,"The original clue or artifact (e.g., phishing URL, leaked email, unique TTP) used to discover additional intel."
+Data Classification,"The process of labeling threat intel as TLP:WHITE, TLP:GREEN, etc., to control how it's shared."
+Threat Intel Maturity Levels,Ranges from Level 1 (IOC feeds) to Level 5 (predictive intel with automated COAs).
+Threat Landscape Report,"A summary of ongoing global/regional threats, often created quarterly or annually, useful for leadership."
+Collection Management Framework (CMF),A methodology to prioritize and assign collection tasks based on strategic value.
+Operational Security (OPSEC),Measures taken by analysts and orgs to prevent adversaries from detecting threat intel research or attribution efforts.
+Threat Knowledge Base,"An internal wiki, MISP, or platform that stores all known indicators, playbooks, actor profiles, and incidents for reuse."
+Tactical Attribution,"Identifying an attacker based on behavior, TTPs, and tools rather than IPs or geography; often used when true attribution is unclear."
+Behavioral IOC,"An IOC based on patterns of behavior (like process injection or scheduled task creation), not static values like hashes or IPs."
+Digital Exhaust,The unintentional trail of data left behind by attackers or systems — useful for threat actor fingerprinting.
+Threat Deception,"The use of honeypots, breadcrumbs, or fake data to lure attackers and observe their TTPs in a controlled environment."
+Threat Fusion,"Combining intelligence from multiple disciplines (SIGINT, HUMINT, TECHINT, OSINT) to form a comprehensive picture."
+Malware Staging Server,A temporary server used by attackers to host malware before it’s delivered to the final victim.
+Actor Tradecraft,The consistent methodologies and procedures that define how a particular actor or group operates.
+Dynamic Infrastructure,"Malicious infrastructure (e.g., IPs, C2s) that changes rapidly to evade detection (e.g., fast-flux DNS, DGAs)."
+Threat Modeling Framework,"Structured methodology (like STRIDE, PASTA, or ATT&CK) used to predict or prevent how adversaries might attack."
+Lure Document,"A decoy document (e.g., fake invoice or resume) embedded with malware, used in phishing or spear-phishing campaigns."
+Threat Taxonomy Drift,"When classification labels for threats evolve or vary across organizations, causing confusion or misalignment."
+Victim Notification Loop,The process of responsibly informing an organization or individual that their data was found in a breach or threat campaign.
+Active Collection,"Engaging with closed communities, impersonating actors, or running bait infrastructure to directly collect high-value intel."
+Collection Gap Analysis,A review process to determine which intelligence sources or methods are missing or underutilized.
+Temporal Analysis,"Studying the timing patterns of attacker behavior (e.g., posting hours, campaign intervals) to support profiling."
+Detection-as-Code (DaC),"The practice of writing detection logic (e.g., Sigma, YARA, KQL) in version-controlled, reusable code repositories."
+Threat Simulation Lab,"An isolated test environment where real malware, TTPs, and threat actor behavior are simulated for defense development."
+Anomaly Clustering,Grouping unusual behaviors or detections to identify patterns that may not be evident individually.
+Intel Drift,"A decline in the relevance, accuracy, or focus of a CTI team’s outputs due to changing threat environments or poor stakeholder alignment."
+Threat Hypothesis Validation,"A structured method where an analyst forms a theory (e.g., “We’re being targeted by X”) and tests it using available data sources."
